@@ -9,6 +9,8 @@ Selected for poster presentation.
 
 Gioia Zheng. [*Fixed Shrinkage for Predictive AI Evaluation with Few Observed Labels*](https://openreview.net/forum?id=unVHJGkE8n).
 
+[NeurIPS record](https://neurips.cc/virtual/2026/loc/sydney/183117) · [OpenReview](https://openreview.net/forum?id=unVHJGkE8n)
+
 This is an accepted PAIEC competition technical report, not a NeurIPS
 main-track paper.
 
