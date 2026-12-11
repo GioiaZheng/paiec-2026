@@ -3,16 +3,12 @@
 Predicting model correctness with few observed labels for the
 [NeurIPS 2026 Predictive AI Evaluation Competition](https://aims.stanford.edu/competition).
 
-**Accepted technical report · PAIEC at NeurIPS 2026 · November 2026**
+**Fixed Shrinkage for Predictive AI Evaluation with Few Observed Labels**
 
-Selected for poster presentation.
+Gioia Zheng. Accepted technical report at the Predictive AI Evaluation Competition
+(PAIEC), NeurIPS 2026; selected for poster presentation.
 
-Gioia Zheng. [*Fixed Shrinkage for Predictive AI Evaluation with Few Observed Labels*](https://openreview.net/forum?id=unVHJGkE8n).
-
-[NeurIPS record](https://neurips.cc/virtual/2026/loc/sydney/183117) · [OpenReview](https://openreview.net/forum?id=unVHJGkE8n)
-
-This is an accepted PAIEC competition technical report, not a NeurIPS
-main-track paper.
+[NeurIPS record](https://neurips.cc/virtual/2026/loc/sydney/183117) · [Report](https://openreview.net/forum?id=unVHJGkE8n)
 
 The submitted method uses fixed Beta(1,1) shrinkage:
 `(successes + 1) / (labels + 2)`, with random label acquisition.
